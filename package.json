@@ -89,5 +89,13 @@
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.16.0"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "overrides": {
+    "parse5": "^8.1.1"
+  },
+  "allowScripts": {
+    "@vscode/vsce-sign@2.0.9": true,
+    "fsevents@2.3.3": true,
+    "keytar@7.9.0": true
+  }
 }
